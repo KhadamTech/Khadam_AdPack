@@ -8,3 +8,13 @@
     "reset_click"
   ]
 }
+
+
+{
+  "name": "load_interstitial",
+  "type": "c",
+  "spec": "load interstitial ad",
+  "color": "#FF9800",
+  "code": "myInterstitialAd.load(MainActivity.this);",
+  "args": []
+}
