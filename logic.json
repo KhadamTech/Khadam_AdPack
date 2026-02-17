@@ -1,0 +1,45 @@
+[
+  {
+    "name": "add_click",
+    "type": "d",
+    "spec": "add 1 to %s",
+    "color": "#FF9800",
+    "args": [
+      {
+        "name": "var",
+        "type": "s"
+      }
+    ]
+  },
+  {
+    "name": "check_click",
+    "type": "e",
+    "spec": "if %s ≥ 3",
+    "color": "#FF9800",
+    "args": [
+      {
+        "name": "var",
+        "type": "s"
+      }
+    ]
+  },
+  {
+    "name": "show_ad",
+    "type": "c",
+    "spec": "show interstitial ad",
+    "color": "#FF9800",
+    "args": []
+  },
+  {
+    "name": "reset_click",
+    "type": "d",
+    "spec": "set %s to 0",
+    "color": "#FF9800",
+    "args": [
+      {
+        "name": "var",
+        "type": "s"
+      }
+    ]
+  }
+]
