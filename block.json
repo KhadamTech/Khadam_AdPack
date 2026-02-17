@@ -1,0 +1,10 @@
+{
+  "name": "Khadam_AdPack",
+  "color": "#FF9800",
+  "blocks": [
+    "add_click",
+    "check_click",
+    "show_ad",
+    "reset_click"
+  ]
+}
